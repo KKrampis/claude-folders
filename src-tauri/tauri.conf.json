@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Claude Folders",
+  "version": "0.1.0",
+  "identifier": "io.github.kkrampis.claudefolders",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Claude Folders",
+        "width": 1380,
+        "height": 880,
+        "minWidth": 980,
+        "minHeight": 600,
+        "center": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "rpm", "appimage", "app", "dmg"],
+    "category": "Productivity",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE",
+    "shortDescription": "File Claude Code outputs into Markdown folders",
+    "longDescription": "Chat with Claude Code or open past sessions, and file whole turn outputs as linked Markdown notes in folders, ready for Obsidian.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": { "minimumSystemVersion": "11.0" }
+  }
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-make-index"
+description = "Enables the make_index command without any pre-configured scope."
+commands.allow = ["make_index"]
+
+[[permission]]
+identifier = "deny-make-index"
+description = "Denies the make_index command without any pre-configured scope."
+commands.deny = ["make_index"]

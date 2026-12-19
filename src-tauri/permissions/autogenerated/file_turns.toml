@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-file-turns"
+description = "Enables the file_turns command without any pre-configured scope."
+commands.allow = ["file_turns"]
+
+[[permission]]
+identifier = "deny-file-turns"
+description = "Denies the file_turns command without any pre-configured scope."
+commands.deny = ["file_turns"]
